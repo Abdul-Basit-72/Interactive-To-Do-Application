@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 📝 Interactive Multi-User To-Do Application
 
 A modern, responsive, and lightweight **To-Do Application** built with pure HTML, CSS, and JavaScript. This application allows you to manage multiple users, assign tasks to them, and track real-time statistics of completed and pending tasks.
