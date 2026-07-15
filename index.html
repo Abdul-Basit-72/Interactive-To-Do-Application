@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-User To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Task Manager</h1>
+
+        <section class="card">
+            <h2>1. Add User</h2>
+            <div class="input-group">
+                <input type="text" id="userNameInput" placeholder="Enter user name (e.g. John Doe)">
+                <button onclick="addUser()">Add User</button>
+            </div>
+            <div id="userStatsContainer">
+                </div>
+        </section>
+
+        <section class="card">
+            <h2>2. Add Task</h2>
+            <div class="input-group">
+                <input type="text" id="taskTextInput" placeholder="What needs to be done?">
+                <select id="taskUserSelect">
+                    <option value="">Select a User</option>
+                    </select>
+                <button onclick="addTask()">Add Task</button>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>3. Tasks</h2>
+            <div class="filter-group">
+                <label for="filterUserSelect">Filter by User:</label>
+                <select id="filterUserSelect" onchange="renderTasks()">
+                    <option value="all">All Users</option>
+                    </select>
+            </div>
+            
+            <ul id="taskList">
+                </ul>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
