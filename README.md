@@ -1,7 +1,8 @@
+<<<<<<< HEAD
 # 📝 Interactive Multi-User To-Do Application
 
 A modern, responsive, and lightweight **To-Do Application** built with pure HTML, CSS, and JavaScript. This application allows you to manage multiple users, assign tasks to them, and track real-time statistics of completed and pending tasks.
-
+git add .
 ---
 
 ## 🚀 Key Features
@@ -41,3 +42,6 @@ A modern, responsive, and lightweight **To-Do Application** built with pure HTML
 2.  **Step 2 - Assign Tasks:** Type a task, select the user from the dropdown, and click "Add Task".
 3.  **Step 3 - Track Progress:** Use the checkboxes to mark tasks as completed. You will see the user statistics (Completed/Pending counts) update instantly.
 4.  **Step 4 - Filter Tasks:** Use the "Filter by User" dropdown at the bottom to easily view tasks assigned to a specific person.
+=======
+# Interactive-To-Do-Application
+>>>>>>> cb4874d44462d88682e839bdcbcaebd698b4b091
